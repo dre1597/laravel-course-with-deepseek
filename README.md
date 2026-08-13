@@ -49,7 +49,7 @@ Código em inglês, explicações em português. Snippets inline. TDD desde o m�
 
 - PHP 8.5+
 - Composer 2.8+
-- Node.js 22+ (pro frontend)
+- Node.js 24+ (pro frontend)
 - Docker + Docker Compose (pros projetos finais)
 - SQLite (dev) / PostgreSQL 17+ ou MySQL 8.4+ (prod)
 

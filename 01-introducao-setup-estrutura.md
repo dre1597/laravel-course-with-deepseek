@@ -8,7 +8,7 @@ Framework MVC para PHP baseado no Symfony. Convention over configuration. Ciclo 
 
 - PHP 8.5+
 - Composer 2.8+
-- Node 22+ ou Bun (pra assets frontend)
+- Node 24+ (pra assets frontend)
 - SQLite (padrão dev) — MySQL 8.4+ ou PostgreSQL 17+ em produção
 - Extensões: `pdo_sqlite`, `pdo_mysql`, `pdo_pgsql`, `mbstring`, `fileinfo`, `openssl`, `tokenizer`, `xml`, `ctype`, `json`, `bcmath`, `sodium`
 
